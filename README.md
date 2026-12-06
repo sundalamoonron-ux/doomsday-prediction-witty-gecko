@@ -8,8 +8,14 @@ One line naming the day the world ends, with a short funny reason — written by
 
 ## The prediction
 
-> March 14, 2031: the world ends when pi finally ends too, and the universe, too embarrassed to admit it, quietly switches itself off.
+> January 1, 2031: the world ends because Earth's New Year's resolution is finally to quit us.
 
 ## How it works
 
-`main.py` writes that single prediction to `/output/entry.txt` (UTF-8, 132 characters — inside the gate of 1–200 characters). Deterministic: every run writes the same line.
+`main.py` writes that single prediction to `/output/entry.txt`. The joke is one idea: January 1 is New Year's resolution day, so the world ends because Earth's resolution is finally to quit us.
+
+## Run it
+
+```sh
+python3 main.py
+```
